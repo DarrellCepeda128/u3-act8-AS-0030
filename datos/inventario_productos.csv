@@ -1,0 +1,13 @@
+SKU_ID,Unidades_Vendidas_Mes,Margen_Ganancia_Pct,Pasillo
+SKU-001,500,10,Abarrotes
+SKU-002,550,12,Bebidas
+SKU-003,480,9,Lácteos
+SKU-004,520,11,Abarrotes
+SKU-005,15,55,Electrónica
+SKU-006,20,60,Joyería
+SKU-007,12,58,Relojes
+SKU-008,18,62,Electrónica
+SKU-009,120,28,Ferretería
+SKU-010,135,30,Jardín
+SKU-011,110,25,Hogar
+SKU-012,125,32,Ferretería
